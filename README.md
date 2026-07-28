@@ -81,3 +81,7 @@ resource "aws_cloudfront_distribution" "frontend" {
 ## AI Collaboration
 
 See [AI_LOG.md](./AI_LOG.md) for the AI tech stack, the prompts used to generate the backend/frontend, and a course-correction note.
+
+## End-to-End Explanation
+
+See [END_TO_END.md](./END_TO_END.md) for a complete project walkthrough, architecture overview, usage instructions, and deployment notes.
